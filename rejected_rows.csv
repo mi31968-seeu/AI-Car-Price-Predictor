@@ -1,6 +1,0 @@
-listing_id,reason
-L001,Duplicate listing ID
-BAD1,Missing or invalid price
-BAD2,Mileage outside prototype range (0–600000 km)
-BAD3,Year outside prototype range (1990–2026)
-BAD4,Unsupported fuel or transmission
