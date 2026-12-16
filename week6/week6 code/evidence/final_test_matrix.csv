@@ -1,0 +1,12 @@
+case,expected,actual,status,detail
+Normal known vehicle,accepted,accepted,PASS,baseline EUR 11750.00; RF EUR 11902.50
+Unknown model fallback,overall median,overall median,PASS,baseline EUR 12500.00; RF EUR 12607.50
+Lower year and mileage boundaries,accepted,accepted,PASS,baseline EUR 12500.00; RF EUR 13265.00
+Upper year and mileage boundaries,accepted,accepted,PASS,baseline EUR 12500.00; RF EUR 10277.50
+Year below range,rejected,rejected,PASS,Year must be between 1990 and 2026.
+Year above range,rejected,rejected,PASS,Year must be between 1990 and 2026.
+Mileage below range,rejected,rejected,PASS,"Mileage must be between 0 and 600,000 km."
+Mileage above range,rejected,rejected,PASS,"Mileage must be between 0 and 600,000 km."
+Missing model,rejected,rejected,PASS,Brand and model are required.
+Unsupported fuel,rejected,rejected,PASS,"Fuel must be Diesel, Petrol, Hybrid or Electric."
+Malformed mileage,rejected,rejected,PASS,Year and mileage must be whole numbers.

@@ -1,0 +1,12 @@
+11/11 checks passed
+PASS: Normal known vehicle (expected accepted; actual accepted)
+PASS: Unknown model fallback (expected overall median; actual overall median)
+PASS: Lower year and mileage boundaries (expected accepted; actual accepted)
+PASS: Upper year and mileage boundaries (expected accepted; actual accepted)
+PASS: Year below range (expected rejected; actual rejected)
+PASS: Year above range (expected rejected; actual rejected)
+PASS: Mileage below range (expected rejected; actual rejected)
+PASS: Mileage above range (expected rejected; actual rejected)
+PASS: Missing model (expected rejected; actual rejected)
+PASS: Unsupported fuel (expected rejected; actual rejected)
+PASS: Malformed mileage (expected rejected; actual rejected)

@@ -1,0 +1,5 @@
+1. Launch app.py using the PowerShell command in README.md.
+2. Enter BMW / 320d / 2016 / 180000 / Diesel / Automatic, pressing Enter after each answer. Say: The forest estimates EUR 11,902.50. Eight matching training cars give a median of EUR 11,750.
+3. Run the program again with lowercase bmw and the same remaining fields. Explain that spelling previously caused a EUR 270 difference. Both outputs now match.
+4. Repeat with mileage -1. Show the allowed range in the error message.
+5. Open comparison.csv and explain the primary holdout and shuffled-fold results. Close by explaining the need for an independent real-listings evaluation.

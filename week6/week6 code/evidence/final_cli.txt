@@ -1,0 +1,16 @@
+Inputs: BMW, 320d, 2016, 180000, Diesel, Automatic
+brand: model: year: mileage_km: fuel: transmission: Random Forest estimate: EUR 11,902.50
+Median baseline: EUR 11,750.00 (matched median; 8 matching training rows)
+Warning: Synthetic-data prototype; not a real market valuation.
+
+PASS
+Inputs: bmw, 320d, 2016, 180000, Diesel, Automatic
+brand: model: year: mileage_km: fuel: transmission: Random Forest estimate: EUR 11,902.50
+Median baseline: EUR 11,750.00 (matched median; 8 matching training rows)
+Warning: Synthetic-data prototype; not a real market valuation.
+
+PASS
+Inputs: BMW, 320d, 2016, -1, Diesel, Automatic
+brand: model: year: mileage_km: fuel: transmission: Invalid input: Mileage must be between 0 and 600,000 km.
+
+PASS
