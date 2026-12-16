@@ -1,0 +1,72 @@
+WEEK 4 | AI CAR PRICE PREDICTOR
+
+Automated unit tests
+test_exceptional_missing_or_unsupported_values_are_rejected (test_app.PredictorWeek4Tests.test_exceptional_missing_or_unsupported_values_are_rejected) ... ok
+test_inclusive_year_and_mileage_boundaries (test_app.PredictorWeek4Tests.test_inclusive_year_and_mileage_boundaries) ... ok
+test_normal_case_expected_and_actual_values (test_app.PredictorWeek4Tests.test_normal_case_expected_and_actual_values) ... ok
+test_outside_boundaries_are_rejected (test_app.PredictorWeek4Tests.test_outside_boundaries_are_rejected) ... ok
+test_train_and_test_are_disjoint (test_app.PredictorWeek4Tests.test_train_and_test_are_disjoint) ... ok
+test_unknown_model_uses_fallback (test_app.PredictorWeek4Tests.test_unknown_model_uses_fallback) ... ok
+test_whitespace_and_case_are_normalized (test_app.PredictorWeek4Tests.test_whitespace_and_case_are_normalized) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.190s
+
+OK
+
+Scenario checks | 11 of 11 passed
+
+01. Normal known vehicle  [PASS]
+Expected: accepted
+Actual:   accepted
+Detail:   baseline EUR 11750.00; RF EUR 11902.50
+
+02. Unknown model fallback  [PASS]
+Expected: overall median
+Actual:   overall median
+Detail:   baseline EUR 12500.00; RF EUR 12607.50
+
+03. Lower year and mileage boundaries  [PASS]
+Expected: accepted
+Actual:   accepted
+Detail:   baseline EUR 12500.00; RF EUR 13265.00
+
+04. Upper year and mileage boundaries  [PASS]
+Expected: accepted
+Actual:   accepted
+Detail:   baseline EUR 12500.00; RF EUR 10277.50
+
+05. Year below range  [PASS]
+Expected: rejected
+Actual:   rejected
+Detail:   Year must be between 1990 and 2026.
+
+06. Year above range  [PASS]
+Expected: rejected
+Actual:   rejected
+Detail:   Year must be between 1990 and 2026.
+
+07. Mileage below range  [PASS]
+Expected: rejected
+Actual:   rejected
+Detail:   Mileage must be between 0 and 600,000 km.
+
+08. Mileage above range  [PASS]
+Expected: rejected
+Actual:   rejected
+Detail:   Mileage must be between 0 and 600,000 km.
+
+09. Missing model  [PASS]
+Expected: rejected
+Actual:   rejected
+Detail:   Brand and model are required.
+
+10. Unsupported fuel  [PASS]
+Expected: rejected
+Actual:   rejected
+Detail:   Fuel must be Diesel, Petrol, Hybrid or Electric.
+
+11. Malformed mileage  [PASS]
+Expected: rejected
+Actual:   rejected
+Detail:   Year and mileage must be whole numbers.
