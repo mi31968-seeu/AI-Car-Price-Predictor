@@ -1,0 +1,11 @@
+{
+  "dataset": "synthetic Week 2 fixture",
+  "training_rows": 48,
+  "held_out_rows": 12,
+  "random_forest_mae_eur": 1371.88,
+  "median_baseline_mae_eur": 487.5,
+  "relative_mae_change_percent": 181.41,
+  "interpretation": "Results describe only the fictional fixture and do not establish real-market accuracy.",
+  "model": "RandomForestRegressor(n_estimators=200, random_state=42)",
+  "preprocessing": "One-hot encode categories; pass through year and mileage; fit on training rows only."
+}
