@@ -1,0 +1,5 @@
+protocol,method,rows,mae,rmse,mape
+Five-fold,forest,60,572.404,746.483,4.901
+Original holdout,forest,12,1371.875,1505.52,11.824
+Five-fold,baseline,60,1037.5,1197.193,8.668
+Original holdout,baseline,12,487.5,565.87,3.845

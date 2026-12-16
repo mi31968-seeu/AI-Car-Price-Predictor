@@ -1,0 +1,24 @@
+test_identical_car_with_lowercase_brand (test_case_equivalence.CaseEquivalence.test_identical_car_with_lowercase_brand) ... FAIL
+
+======================================================================
+FAIL: test_identical_car_with_lowercase_brand (test_case_equivalence.CaseEquivalence.test_identical_car_with_lowercase_brand)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/c36c4875c6e7/Week6/test_case_equivalence.py", line 12, in test_identical_car_with_lowercase_brand
+    self.assertEqual(original, typed)
+AssertionError: {'ran[13 chars]r': 11902.5, 'baseline_eur': 11750.0, 'baselin[118 chars]on.'} != {'ran[13 chars]r': 12172.5, 'baseline_eur': 11750.0, 'baselin[118 chars]on.'}
+  {'baseline_eur': 11750.0,
+   'baseline_method': 'matched median',
+   'matching_training_rows': 8,
+   'note': 'Synthetic-data prototype; not a real market valuation.',
+-  'random_forest_eur': 11902.5}
+?                         ^^
+
++  'random_forest_eur': 12172.5}
+?                        + ^
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.142s
+
+FAILED (failures=1)

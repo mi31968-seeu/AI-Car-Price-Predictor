@@ -1,0 +1,19 @@
+--- ../Week5/app.py	2026-12-03 09:41:49.592020604 +0000
++++ app.py	2026-12-03 09:47:37.515846708 +0000
+@@ -1,4 +1,4 @@
+-"""Week 3 prototype: trained Random Forest and median baseline."""
++"""Final prototype: trained Random Forest and median baseline."""
+ from pathlib import Path
+ import statistics
+ import pandas as pd
+@@ -70,6 +70,10 @@
+     if model is None:
+         model = build_model()
+         model.fit(train[FEATURES], train["price_eur"])
++    # Match user spelling to the labels learned from this training split.
++    for field in ("brand", "model"):
++        labels = {label.casefold(): label for label in train[field].unique()}
++        clean[field] = labels.get(clean[field].casefold(), clean[field])
+     row = pd.DataFrame([clean], columns=FEATURES)
+     model_price = float(model.predict(row)[0])
+     matches = train[

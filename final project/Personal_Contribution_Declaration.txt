@@ -1,0 +1,3 @@
+Mustafa Ismaili | 131968 | Introduction to Artificial Intelligence
+
+I selected the AI Car Price Predictor topic, supplied the weekly submission requirements, and requested a manually checkable baseline and a comparison with the AI model. I used ChatGPT for the assistance described in the AI-use disclosure.
