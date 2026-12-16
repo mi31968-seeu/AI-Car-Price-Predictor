@@ -1,0 +1,73 @@
+protocol,fold,listing_id,brand,model,year,mileage_km,fuel,transmission,price_eur,forest,baseline,forest_error,baseline_error
+Original holdout,0,L009,BMW,320d,2016,146000,Diesel,Automatic,11200,13265.0,11750.0,2065.0,550.0
+Original holdout,0,L010,BMW,320d,2016,138000,Diesel,Manual,12800,13150.0,11750.0,350.0,-1050.0
+Original holdout,0,L019,Volkswagen,Golf,2017,149000,Diesel,Manual,9800,12010.0,10250.0,2210.0,450.0
+Original holdout,0,L020,Volkswagen,Golf,2017,141000,Diesel,Automatic,11150,12102.5,10250.0,952.5,-900.0
+Original holdout,0,L029,Audi,A4,2018,152000,Diesel,Automatic,15900,17472.5,16250.0,1572.5,350.0
+Original holdout,0,L030,Audi,A4,2018,144000,Diesel,Automatic,17000,17472.5,16250.0,472.5,-750.0
+Original holdout,0,L039,Mercedes-Benz,C220,2016,155000,Diesel,Automatic,14500,16142.5,14750.0,1642.5,250.0
+Original holdout,0,L040,Mercedes-Benz,C220,2016,147000,Diesel,Manual,15350,16002.5,14750.0,652.5,-600.0
+Original holdout,0,L049,Skoda,Octavia,2019,158000,Diesel,Manual,13100,14672.5,13250.0,1572.5,150.0
+Original holdout,0,L050,Skoda,Octavia,2019,150000,Diesel,Automatic,13700,14810.0,13250.0,1110.0,-450.0
+Original holdout,0,L059,Ford,Focus,2018,161000,Petrol,Automatic,9200,11267.5,9250.0,2067.5,50.0
+Original holdout,0,L060,Ford,Focus,2018,153000,Petrol,Automatic,9550,11345.0,9250.0,1795.0,-300.0
+Five-fold,1,L002,BMW,320d,2016,202000,Diesel,Automatic,10500,11022.5,12250.0,522.5,1750.0
+Five-fold,1,L004,BMW,320d,2016,186000,Diesel,Manual,11500,11622.5,12250.0,122.5,750.0
+Five-fold,1,L011,Volkswagen,Golf,2017,213000,Diesel,Automatic,8500,10048.25,10750.0,1548.25,2250.0
+Five-fold,1,L012,Volkswagen,Golf,2017,205000,Diesel,Automatic,9000,10053.25,10750.0,1053.25,1750.0
+Five-fold,1,L023,Audi,A4,2018,200000,Diesel,Automatic,15500,15637.5,16750.0,137.5,1250.0
+Five-fold,1,L029,Audi,A4,2018,152000,Diesel,Automatic,15900,17066.75,16750.0,1166.75,850.0
+Five-fold,1,L031,Mercedes-Benz,C220,2016,219000,Diesel,Manual,13000,13925.0,14750.0,925.0,1750.0
+Five-fold,1,L036,Mercedes-Benz,C220,2016,179000,Diesel,Automatic,15500,15572.5,14750.0,72.5,-750.0
+Five-fold,1,L041,Skoda,Octavia,2019,222000,Diesel,Automatic,11500,12232.5,13400.0,732.5,1900.0
+Five-fold,1,L045,Skoda,Octavia,2019,190000,Diesel,Automatic,13500,13863.5,13400.0,363.5,-100.0
+Five-fold,1,L056,Ford,Focus,2018,185000,Petrol,Automatic,10000,10057.75,9100.0,57.75,-900.0
+Five-fold,1,L058,Ford,Focus,2018,169000,Petrol,Manual,11000,9617.5,9100.0,-1382.5,-1900.0
+Five-fold,2,L006,BMW,320d,2016,170000,Diesel,Automatic,12500,12827.5,11750.0,327.5,-750.0
+Five-fold,2,L009,BMW,320d,2016,146000,Diesel,Automatic,11200,12959.0,11750.0,1759.0,550.0
+Five-fold,2,L015,Volkswagen,Golf,2017,181000,Diesel,Automatic,10500,10886.5,9900.0,386.5,-600.0
+Five-fold,2,L020,Volkswagen,Golf,2017,141000,Diesel,Automatic,11150,10864.5,9900.0,-285.5,-1250.0
+Five-fold,2,L022,Audi,A4,2018,208000,Diesel,Manual,15000,15432.5,16250.0,432.5,1250.0
+Five-fold,2,L027,Audi,A4,2018,168000,Diesel,Automatic,17500,16836.0,16250.0,-664.0,-1250.0
+Five-fold,2,L034,Mercedes-Benz,C220,2016,195000,Diesel,Manual,14500,14416.25,14750.0,-83.75,250.0
+Five-fold,2,L037,Mercedes-Benz,C220,2016,171000,Diesel,Manual,16000,15896.75,14750.0,-103.25,-1250.0
+Five-fold,2,L048,Skoda,Octavia,2019,166000,Diesel,Automatic,15000,14305.0,13250.0,-695.0,-1750.0
+Five-fold,2,L049,Skoda,Octavia,2019,158000,Diesel,Manual,13100,13942.25,13250.0,842.25,150.0
+Five-fold,2,L052,Ford,Focus,2018,217000,Petrol,Manual,8000,8610.0,9375.0,610.0,1375.0
+Five-fold,2,L055,Ford,Focus,2018,193000,Petrol,Manual,9500,10109.5,9375.0,609.5,-125.0
+Five-fold,3,L003,BMW,320d,2016,194000,Diesel,Automatic,11000,11012.5,11750.0,12.5,750.0
+Five-fold,3,L008,BMW,320d,2016,154000,Diesel,Automatic,13500,11800.75,11750.0,-1699.25,-1750.0
+Five-fold,3,L014,Volkswagen,Golf,2017,189000,Diesel,Automatic,10000,10223.25,10150.0,223.25,150.0
+Five-fold,3,L016,Volkswagen,Golf,2017,173000,Diesel,Manual,11000,10730.5,10150.0,-269.5,-850.0
+Five-fold,3,L026,Audi,A4,2018,176000,Diesel,Automatic,17000,16865.5,15950.0,-134.5,-1050.0
+Five-fold,3,L030,Audi,A4,2018,144000,Diesel,Automatic,17000,16397.0,15950.0,-603.0,-1050.0
+Five-fold,3,L038,Mercedes-Benz,C220,2016,163000,Diesel,Automatic,16500,15537.0,14750.0,-963.0,-1750.0
+Five-fold,3,L039,Mercedes-Benz,C220,2016,155000,Diesel,Automatic,14500,15259.5,14750.0,759.5,250.0
+Five-fold,3,L042,Skoda,Octavia,2019,214000,Diesel,Automatic,12000,12040.0,13600.0,40.0,1600.0
+Five-fold,3,L043,Skoda,Octavia,2019,206000,Diesel,Manual,12500,12637.5,13600.0,137.5,1100.0
+Five-fold,3,L053,Ford,Focus,2018,209000,Petrol,Automatic,8500,8890.25,9525.0,390.25,1025.0
+Five-fold,3,L059,Ford,Focus,2018,161000,Petrol,Automatic,9200,10253.75,9525.0,1053.75,325.0
+Five-fold,4,L005,BMW,320d,2016,178000,Diesel,Automatic,12000,11912.0,11350.0,-88.0,-650.0
+Five-fold,4,L010,BMW,320d,2016,138000,Diesel,Manual,12800,11774.75,11350.0,-1025.25,-1450.0
+Five-fold,4,L017,Volkswagen,Golf,2017,165000,Diesel,Automatic,11500,11480.25,10250.0,-19.75,-1250.0
+Five-fold,4,L019,Volkswagen,Golf,2017,149000,Diesel,Manual,9800,11332.5,10250.0,1532.5,450.0
+Five-fold,4,L024,Audi,A4,2018,192000,Diesel,Automatic,16000,16142.5,16200.0,142.5,200.0
+Five-fold,4,L028,Audi,A4,2018,160000,Diesel,Manual,18000,16244.5,16200.0,-1755.5,-1800.0
+Five-fold,4,L032,Mercedes-Benz,C220,2016,211000,Diesel,Automatic,13500,13452.5,15175.0,-47.5,1675.0
+Five-fold,4,L033,Mercedes-Benz,C220,2016,203000,Diesel,Automatic,14000,14317.5,15175.0,317.5,1175.0
+Five-fold,4,L046,Skoda,Octavia,2019,182000,Diesel,Manual,14000,13425.0,13050.0,-575.0,-950.0
+Five-fold,4,L047,Skoda,Octavia,2019,174000,Diesel,Automatic,14500,14223.5,13050.0,-276.5,-1450.0
+Five-fold,4,L054,Ford,Focus,2018,201000,Petrol,Automatic,9000,9527.0,9350.0,527.0,350.0
+Five-fold,4,L060,Ford,Focus,2018,153000,Petrol,Automatic,9550,10398.5,9350.0,848.5,-200.0
+Five-fold,5,L001,BMW,320d,2016,210000,Diesel,Manual,10000,10748.0,11750.0,748.0,1750.0
+Five-fold,5,L007,BMW,320d,2016,162000,Diesel,Manual,13000,12839.0,11750.0,-161.0,-1250.0
+Five-fold,5,L013,Volkswagen,Golf,2017,197000,Diesel,Manual,9500,9817.5,10250.0,317.5,750.0
+Five-fold,5,L018,Volkswagen,Golf,2017,157000,Diesel,Automatic,12000,10631.0,10250.0,-1369.0,-1750.0
+Five-fold,5,L021,Audi,A4,2018,216000,Diesel,Automatic,14500,15292.5,16500.0,792.5,2000.0
+Five-fold,5,L025,Audi,A4,2018,184000,Diesel,Manual,16500,16892.5,16500.0,392.5,0.0
+Five-fold,5,L035,Mercedes-Benz,C220,2016,187000,Diesel,Automatic,15000,14890.0,14500.0,-110.0,-500.0
+Five-fold,5,L040,Mercedes-Benz,C220,2016,147000,Diesel,Manual,15350,14998.0,14500.0,-352.0,-850.0
+Five-fold,5,L044,Skoda,Octavia,2019,198000,Diesel,Automatic,13000,13212.5,13300.0,212.5,300.0
+Five-fold,5,L050,Skoda,Octavia,2019,150000,Diesel,Automatic,13700,14051.0,13300.0,351.0,-400.0
+Five-fold,5,L051,Ford,Focus,2018,225000,Petrol,Automatic,7500,8439.5,9350.0,939.5,1850.0
+Five-fold,5,L057,Ford,Focus,2018,177000,Petrol,Automatic,10500,10226.0,9350.0,-274.0,-1150.0
